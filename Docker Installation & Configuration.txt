@@ -17,6 +17,7 @@ docker info
 service docker status
 docker ps (process status)  to show all running processes
 docker ps -a (To List all type of containers)
+docker run -d --name my-nginx -p 8080:80 nginx :->-> port mapping command
 hub.docker.com
 docker run -it ubuntu /bin/bash
 docker ps -a
@@ -32,5 +33,3 @@ docker images
 -<= Now create container from the image->
 docker run nginx
 q
-we are already in the container now this container will be being shared with every one until client confirms everything is working fine.
-by default new image will be public - can be change it to private password required
