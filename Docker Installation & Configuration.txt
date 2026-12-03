@@ -21,14 +21,16 @@ hub.docker.com
 docker run -it ubuntu /bin/bash
 docker ps -a
 docker images
+Go to hub.docker .com check image name to download
+docker pull nginx
+--------------------------------------------------------------------------------------------------------------
 docker tag ubuntu viveknigam18/task1 (image hub.docker.com under my profile it will list with this name)
 docker push viveknigam18/task1
 Pushed
-check now on hub.docker .com image will be listed there
-docker pull viveknigam18/task1
+--------------------------------------------------------------------------------------------------------------
 docker images
 -<= Now create container from the image->
-docker run -it --name Vivek (& image ID)
-ls
+docker run nginx
+q
 we are already in the container now this container will be being shared with every one until client confirms everything is working fine.
 by default new image will be public - can be change it to private password required
